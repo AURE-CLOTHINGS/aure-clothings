@@ -1,4 +1,4 @@
-## Hi there 👋
+## AURE is a modern clothing brand built around presence, individuality, and effortless confidence. Created for people who do not need to follow the crowd, AURE brings together two distinct worlds: expressive streetwear and refined luxury.
 
 <!--
 **AURE-CLOTHINGS/aure-clothings** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
